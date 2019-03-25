@@ -1,18 +1,13 @@
-# Welcome to the BLUE wiki!
+<h1>Welcome to the Blue AQM wiki!</h1>
+<h2>About Blue</h2> 
+summary about blue <br>
+<h2>​Upgrade the existing blue code and validate it </h2>
+wirte about what kind upgrade and validation we are trying. <br>
 
-***
+<h2>Resources:</h2>
+<p> add all the realted links here <\p>
+ <li> <a href="https://www.nsnam.org/docs/dce/manual/html/index.html">ns3 Manual</a> 
 
-To prevent increasing packet loss rates, algorithms like RED were developed. Although active queue management techniques can potentially reduce packet loss, the paper showed that these current techniques aren't very effective. These queue management algorithms use queue length as indicator for congestion. BLUE is a new algorithm that works fundamentally different. BLUE uses packet loss and link idle events to manage congestion.
-
-***
-
-BLUE algorithm:
-
-`Upon packet loss (or Qlen > L) event:`
-    `if ( (now - last update) > freeze time ) then`
-         `pm = pm + d1`
-         `last update = now`
-`Upon link idle event:`
-    `if ( (now - last update) > freeze time ) then`
-         `pm = pm - d2`
-         `last update = now`
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-1">Week 1</a></h2>
+<li> Create the wiki page
+<li> weely task to be added here <br>
