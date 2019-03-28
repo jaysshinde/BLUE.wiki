@@ -32,8 +32,8 @@ Write about what kind upgrade and validation we are trying. <br>
 
 
 <h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-1">Week 2</a></h2>
-<li> Implementating changes in BLUE AQM which is in ns-3.25 version to current ns-3.29
-<li> Implementating changes in old test files according to the newer version
-<li> Testing the implemented changes 
-</P> Comparing results with the older implementation of BLUE AQM
+<li> Implemented changes in blue-queue-disc.cc and blue-queue-disc.h files of ns-3.25 version to ns-3.29 version.
+<li> Implemented changes in red-vs-blue.cc file of ns-3.25 version with reference to red-vs-ared.cc file. 
+<li> Run the red-vs-blue file to Test the implemented changes by comparing the drops due to probability mark and queue_limit in both versions.
+</P> 
 
