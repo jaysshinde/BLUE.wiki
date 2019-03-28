@@ -34,6 +34,5 @@ Write about what kind upgrade and validation we are trying. <br>
 <h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-1">Week 2</a></h2>
 <li> Implemented changes in blue-queue-disc.cc and blue-queue-disc.h files of ns-3.25 version to ns-3.29 version.
 <li> Implemented changes in red-vs-blue.cc file of ns-3.25 version with reference to red-vs-ared.cc file. 
-<li> Run the red-vs-blue file to Test the implemented changes by comparing the drops due to probability mark and queue_limit in both versions.
+<li> Run the red-vs-blue.cc file to test the implemented changes by comparing the drops due to probability mark and queue_limit in both versions.
 </P> 
-
