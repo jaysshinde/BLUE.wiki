@@ -16,4 +16,8 @@ that concludes our project work <br></p>
 <h3>Things we learned through this project</h3>
 <o>
 <li> Having knowledge about the Aqm which is blue in our case
-<li> How to import the changes 
+<li> Having knowledge about changes made in the different ns3 version in our case ns-3.25 and ns-3 dev
+<li> how to implement those changes through going through lots of files
+<li> How to verify our changes were done are same according to older version or not
+<li> How to make a test suit for a AQM and validating the AQM with it
+</o>
