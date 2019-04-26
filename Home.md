@@ -41,7 +41,7 @@ Write about what kind upgrade and validation we are trying. <br>
 <li> Implemented changes in pfifo-vs-blue.cc file of ns-3.25 version with reference to pfifo-vs-red.cc file. 
 <li> Run the pfifo-vs-blue.cc file to test the implemented changes by comparing the drops due to probability mark and queue_limit in both versions.
 </P> 
-<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-4">Week 3</a></h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-4">Week 4</a></h2>
 <li> Implemented changes in test-suit-blue.cc file of ns-3.25 version with reference to test-suit-red.cc file. 
 <li> Run the test-suit-blue.cc file to test the implemented changes by comparing and passing the test cases due to probability mark and queue_limit in both versions.
 </P> 
