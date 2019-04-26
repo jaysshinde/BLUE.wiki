@@ -28,11 +28,20 @@ Write about what kind upgrade and validation we are trying. <br>
 <h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-1">Week 1</a></h2>
 <li> Understanding BLUE AQM Algorithm
 <li> Understanding BLUE Implementation in ns-3.25
-<li> Understanding changes Implementated in ns-3.29 W.R.T to old version
+<li> Understanding changes Implementated in ns-3 dev W.R.T to old version
 
 
-<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-1">Week 2</a></h2>
-<li> Implemented changes in blue-queue-disc.cc and blue-queue-disc.h files of ns-3.25 version to ns-3.29 version.
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-2">Week 2</a></h2>
+<li> Implemented changes in blue-queue-disc.cc and blue-queue-disc.h files of ns-3.25 version to ns-3 dev version.
 <li> Implemented changes in red-vs-blue.cc file of ns-3.25 version with reference to red-vs-ared.cc file. 
 <li> Run the red-vs-blue.cc file to test the implemented changes by comparing the drops due to probability mark and queue_limit in both versions.
+</P> 
+
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-3">Week 3</a></h2>
+<li> Implemented changes in pfifo-vs-blue.cc file of ns-3.25 version with reference to pfifo-vs-red.cc file. 
+<li> Run the pfifo-vs-blue.cc file to test the implemented changes by comparing the drops due to probability mark and queue_limit in both versions.
+</P> 
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-4">Week 3</a></h2>
+<li> Implemented changes in test-suit-blue.cc file of ns-3.25 version with reference to test-suit-red.cc file. 
+<li> Run the test-suit-blue.cc file to test the implemented changes by comparing and passing the test cases due to probability mark and queue_limit in both versions.
 </P> 
